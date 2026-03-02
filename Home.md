@@ -1,6 +1,6 @@
 # VisitScotland BloomReach CMS Project
 
-> [!IMPORTANT] This page is under construction
+> [!NOTE] This page is under construction
 
 Welcome to the engineering documentation for our BloomReach CMS platform. This site provides a structured reference for
 developers working with our headless CMS implementation, associated integrations, development standards, and operational
@@ -32,7 +32,7 @@ This is the recommended starting point for understanding how content flows from 
    
 This section documents standard patterns used in the codebase to ensure consistency and clarity across teams. 
 
-> [!IMPORTANT] This section is under construction 
+> [!WARNING] This section is under construction 
 > 
 > This section is meant to include topics such as
 > 
