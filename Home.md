@@ -27,6 +27,10 @@ includes:
 
 This is the recommended starting point for understanding how content flows from BloomReach to consuming applications.
 
+> [!NOTE] Work in progress
+> 
+> - [Injecting data into the payload](api-data/content-components.md)
+
 <a id="how-to"></a>
 ## Development Patterns & How‑To Guides
    
