@@ -29,7 +29,7 @@ This is the recommended starting point for understanding how content flows from 
 
 > [!NOTE] Work in progress
 > 
-> - [Injecting data into the payload](api-data/content-components.md)
+> - [Injecting data into the payload](api-data/content-components)
 
 <a id="how-to"></a>
 ## Development Patterns & How‑To Guides
